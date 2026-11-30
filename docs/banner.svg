@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="532" height="96" viewBox="0 0 532 96" role="img" aria-label="Bandeau MeetingReminder : Point hebdo équipe, dans 2 min, bouton Rejoindre">
+  <defs>
+    <filter id="shadow" x="-10%" y="-40%" width="120%" height="180%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Capsule -->
+  <rect x="16" y="16" width="500" height="64" rx="32" fill="#ececec" filter="url(#shadow)"/>
+  <rect x="16.5" y="16.5" width="499" height="63" rx="31.5" fill="none" stroke="#000" stroke-opacity="0.08"/>
+
+  <!-- Badge Google Meet -->
+  <rect x="32" y="28" width="40" height="40" rx="10" fill="#008a7a"/>
+  <rect x="41" y="41.5" width="15" height="13" rx="3" fill="#fff"/>
+  <path d="M57.5 46 L63 42.5 V53.5 L57.5 50 Z" fill="#fff" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Titre -->
+  <text x="84" y="45" font-size="15" font-weight="600" fill="#1d1d1f">Point hebdo équipe</text>
+
+  <!-- Sous-titre -->
+  <rect x="84" y="56" width="9" height="8" rx="1.8" fill="#008a7a"/>
+  <path d="M94 58.6 L97.5 56.5 V63.5 L94 61.4 Z" fill="#008a7a"/>
+  <text x="103" y="64" font-size="13"><tspan fill="#e5484d">Dans 2 min</tspan><tspan dx="7" fill="#86868b">10:00 – 10:30</tspan></text>
+
+  <!-- Bouton Rejoindre + menu -->
+  <rect x="320" y="28" width="150" height="40" rx="20" fill="#4585db"/>
+  <text x="340" y="53" font-size="15" font-weight="600" fill="#fff">Rejoindre</text>
+  <rect x="429" y="37" width="1" height="22" fill="#fff" fill-opacity="0.35"/>
+  <path d="M445 45.5 L450 50.5 L455 45.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Fermer -->
+  <path d="M488 44 L496 52 M496 44 L488 52" stroke="#86868b" stroke-width="2" stroke-linecap="round"/>
+</svg>

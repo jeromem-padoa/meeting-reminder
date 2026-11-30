@@ -1,6 +1,8 @@
-# MeetingReminder
+<h1><img src="Resources/AppIcon.png" alt="" width="64" align="absmiddle"> MeetingReminder</h1>
 
 Petite app de barre des menus pour macOS 14+ : 2 minutes avant chaque réunion, un bandeau flottant apparaît en haut de l'écran avec un bouton **Rejoindre**.
+
+<p align="center"><img src="docs/banner.svg" alt="Bandeau affiché 2 minutes avant une réunion, avec le bouton Rejoindre" width="532"></p>
 
 L'agenda est lu via le Calendrier de macOS (EventKit). Votre compte Google doit donc être ajouté dans *Réglages Système → Comptes Internet*. Aucun OAuth n'est nécessaire.
 
