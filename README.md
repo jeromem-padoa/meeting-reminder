@@ -7,10 +7,10 @@ L'agenda est lu via le Calendrier de macOS (EventKit). Votre compte Google doit 
 ## Installation
 
 ```bash
-cd MeetingReminder
-chmod +x build.sh
-./build.sh --install
+make install   # build + installe dans ~/Applications et lance l'app
 ```
+
+Autres cibles : `make` (build seul), `make dmg` (image disque), `make help` (liste complète).
 
 Au premier lancement :
 1. macOS demande l'accès à l'agenda : cliquez sur **Autoriser l'accès complet**.

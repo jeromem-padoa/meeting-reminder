@@ -1,0 +1,9 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Build de l'app (bundle, icns, dmg)
+build/
+
+# macOS
+.DS_Store
